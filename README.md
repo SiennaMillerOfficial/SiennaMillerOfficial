@@ -21,14 +21,14 @@
 
 ## 👩‍💻 About Me
 
-<table>
+<table align="center">
 <tr>
 <td width="60%" valign="top">
 
-- 🔹 **5+ years** in Software Quality Assurance and Test Automation
-- 🔹 Expertise in **Playwright, Cypress, Selenium, Appium & API Testing**
-- 🔹 Experienced in **Agile** environments as both **QA Lead** and **Scrum Master**
-- 🔹 Passionate about **Quality Engineering, Shift-Left Testing** and **Continuous Improvement**
+- 🔹 **5+ years** in Software Quality Assurance and Test<br/>Automation
+- 🔹 Expertise in **Playwright, Cypress, Selenium, Appium & API**<br/>**Testing**
+- 🔹 Experienced in **Agile** environments as both **QA Lead** and<br/>**Scrum Master**
+- 🔹 Passionate about **Quality Engineering**, **Shift-Left Testing**<br/>and **Continuous Improvement**
 
 </td>
 <td width="40%" align="center" valign="middle">
