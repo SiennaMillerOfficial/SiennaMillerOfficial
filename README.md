@@ -65,7 +65,7 @@
 
 ## 🛠️ Tech Stack
 
-<table>
+<table align="center">
 <tr>
 <td align="center" width="33%" valign="top">
 <h4>🤖 Test Automation</h4>
@@ -74,14 +74,14 @@
 <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logoColor=white" alt="Playwright" />
 <img src="https://img.shields.io/badge/Appium-662CF5?style=flat-square&logo=appium&logoColor=white" alt="Appium" />
 <img src="https://img.shields.io/badge/Robot_Framework-00A0A0?style=flat-square&logoColor=white" alt="Robot Framework" />
-<br/><br/>
+<br/>
 </td>
 <td align="center" width="33%" valign="top">
 <h4>💻 Languages & Web</h4>
 <img src="https://skillicons.dev/icons?i=python,java,js,ts" height="34" alt="Python, Java, JavaScript, TypeScript" />
 <br/>
 <img src="https://skillicons.dev/icons?i=cpp,html,css,react" height="34" alt="C++, HTML, CSS, React" />
-<br/><br/>
+<br/>
 </td>
 <td align="center" width="33%" valign="top">
 <h4>⚡ API & Performance</h4>
@@ -92,23 +92,23 @@
 <br/>
 <img src="https://img.shields.io/badge/BrowserStack-F48120?style=flat-square&logoColor=white" alt="BrowserStack" />
 <img src="https://img.shields.io/badge/REST_API-0096D6?style=flat-square&logoColor=white" alt="REST API" />
-<br/><br/>
+<br/>
 </td>
 </tr>
 <tr>
-<td align="center" valign="top">
+<td align="center" width="33%" valign="top">
 <h4>☁️ CI/CD & Cloud</h4>
 <img src="https://skillicons.dev/icons?i=github,git,githubactions" height="34" alt="GitHub, Git, GitHub Actions" />
 <br/>
 <img src="https://skillicons.dev/icons?i=azure,aws,gcp" height="34" alt="Azure, AWS, Google Cloud" />
-<br/><br/>
+<br/>
 </td>
-<td align="center" valign="top">
+<td align="center" width="33%" valign="top">
 <h4>🗄️ Databases</h4>
 <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb" height="34" alt="MySQL, PostgreSQL, MongoDB" />
-<br/><br/>
+<br/>
 </td>
-<td align="center" valign="top">
+<td align="center" width="33%" valign="top">
 <h4>📋 Test & Project Management</h4>
 <img src="https://img.shields.io/badge/Jira-0052CC?style=flat-square&logoColor=white" alt="Jira" />
 <img src="https://img.shields.io/badge/Asana-F06A6A?style=flat-square&logo=asana&logoColor=white" alt="Asana" />
@@ -121,7 +121,7 @@
 <img src="https://img.shields.io/badge/TestRail-65C179?style=flat-square&logo=testrail&logoColor=white" alt="TestRail" />
 <img src="https://img.shields.io/badge/QMetry-FF6B00?style=flat-square&logoColor=white" alt="QMetry" />
 <img src="https://img.shields.io/badge/Bugzilla-CC0000?style=flat-square&logoColor=white" alt="Bugzilla" />
-<br/><br/>
+<br/>
 </td>
 </tr>
 </table>
