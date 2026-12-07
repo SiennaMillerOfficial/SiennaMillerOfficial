@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Sienna Miller, Senior Software QA Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050208"/>
+      <stop offset="0.5" stop-color="#0E0618"/>
+      <stop offset="1" stop-color="#1C0B30"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/>
+      <stop offset="0.5" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#EC4899"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A855F7" stop-opacity="0.65"/>
+      <stop offset="0.5" stop-color="#A855F7" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#EC4899" stop-opacity="0.55"/>
+    </linearGradient>
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#D8B4FE"/>
+    </pattern>
+    <linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.45" stop-color="#F3E8FF"/>
+      <stop offset="0.8" stop-color="#D8B4FE"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1A0F2E" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#0B0614" stop-opacity="0.9"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-50%" width="140%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feColorMatrix in="b" type="matrix" values="0 0 0 0 0.55  0 0 0 0 0.45  0 0 0 0 1  0 0 0 0.55 0" result="c"/>
+      <feMerge><feMergeNode in="c"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="frame"><rect width="1200" height="340" rx="22"/></clipPath>
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; }
+      .fade { opacity: 0; animation: fade 0.9s ease-out forwards; }
+      @keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+      .d1 { animation-delay: .1s; } .d2 { animation-delay: .35s; } .d3 { animation-delay: .6s; }
+      .d4 { animation-delay: .85s; } .d5 { animation-delay: 1.1s; }
+      .t1 { animation-delay: 1.3s; } .t2 { animation-delay: 1.8s; } .t3 { animation-delay: 2.3s; }
+      .t4 { animation-delay: 2.8s; } .t5 { animation-delay: 3.4s; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <g filter="url(#blur)">
+      <circle cx="170" cy="40" r="160" fill="#7C3AED" opacity="0.75">
+        <animate attributeName="cx" values="170;270;170" dur="14s" repeatCount="indefinite"/>
+        <animate attributeName="cy" values="40;100;40" dur="11s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="560" cy="360" r="140" fill="#DB2777" opacity="0.55">
+        <animate attributeName="cx" values="560;660;560" dur="13s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1060" cy="60" r="150" fill="#A21CAF" opacity="0.55">
+        <animate attributeName="cy" values="60;130;60" dur="12s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="960" cy="330" r="130" fill="#EC4899" opacity="0.30">
+        <animate attributeName="cx" values="960;880;960" dur="15s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+    <rect width="1200" height="340" fill="url(#dots)" opacity="0.08"/>
+    <rect x="0.75" y="0.75" width="1198.5" height="338.5" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+
+    <g class="sans">
+      <g class="fade d1">
+        <rect x="70" y="62" width="44" height="4" rx="2" fill="url(#accent)"/>
+        <text x="126" y="69" fill="#D8B4FE" font-size="15" font-weight="600" letter-spacing="3.5">SENIOR SOFTWARE QA ENGINEER</text>
+      </g>
+      <text class="fade d2" x="66" y="152" fill="url(#name)" font-size="78" font-weight="800" letter-spacing="-1.5" filter="url(#glow)">Sienna Miller</text>
+      <text class="fade d3" x="70" y="196" fill="#CBD5E1" font-size="22" font-weight="500">SDET  ·  Test Automation Architect  ·  Scrum Master</text>
+      <g class="fade d4">
+        <rect x="70.0" y="230" width="123.8" height="34" rx="17.0" fill="#FFFFFF" fill-opacity="0.05" stroke="#D8B4FE" stroke-opacity="0.28"/><circle cx="86.0" cy="247.0" r="4.5" fill="#A855F7"/><text x="98.0" y="252.0" fill="#F3E8FF" font-size="16" font-weight="600">Playwright</text>
+        <rect x="203.8" y="230" width="104.7" height="34" rx="17.0" fill="#FFFFFF" fill-opacity="0.05" stroke="#D8B4FE" stroke-opacity="0.28"/><circle cx="219.8" cy="247.0" r="4.5" fill="#EC4899"/><text x="231.8" y="252.0" fill="#F3E8FF" font-size="16" font-weight="600">Cypress</text>
+        <rect x="318.5" y="230" width="110.0" height="34" rx="17.0" fill="#FFFFFF" fill-opacity="0.05" stroke="#D8B4FE" stroke-opacity="0.28"/><circle cx="334.5" cy="247.0" r="4.5" fill="#C084FC"/><text x="346.5" y="252.0" fill="#F3E8FF" font-size="16" font-weight="600">Selenium</text>
+        <rect x="438.5" y="230" width="96.2" height="34" rx="17.0" fill="#FFFFFF" fill-opacity="0.05" stroke="#D8B4FE" stroke-opacity="0.28"/><circle cx="454.5" cy="247.0" r="4.5" fill="#F472B6"/><text x="466.5" y="252.0" fill="#F3E8FF" font-size="16" font-weight="600">Appium</text>
+        <rect x="544.7" y="230" width="123.9" height="34" rx="17.0" fill="#FFFFFF" fill-opacity="0.05" stroke="#D8B4FE" stroke-opacity="0.28"/><circle cx="560.7" cy="247.0" r="4.5" fill="#E879F9"/><text x="572.7" y="252.0" fill="#F3E8FF" font-size="16" font-weight="600">API Testing</text>
+      </g>
+      <text class="fade d5" x="70" y="298" fill="#94A3B8" font-size="15" font-style="italic">Building scalable automation frameworks · Shift-left quality · Faster, reliable delivery</text>
+    </g>
+
+    <g class="fade d3">
+      <rect x="770" y="58" width="370" height="226" rx="14" fill="url(#card)" stroke="url(#edge)" stroke-width="1.2"/>
+      <path d="M770 72 a14 14 0 0 1 14 -14 h342 a14 14 0 0 1 14 14 v24 h-370 z" fill="#FFFFFF" fill-opacity="0.04"/>
+      <line x1="770" y1="96" x2="1140" y2="96" stroke="#D8B4FE" stroke-opacity="0.15"/>
+      <circle cx="794" cy="77" r="6" fill="#FF5F57"/>
+      <circle cx="814" cy="77" r="6" fill="#FEBC2E"/>
+      <circle cx="834" cy="77" r="6" fill="#C084FC"/>
+      <text class="mono" x="955" y="82" fill="#A78BBA" font-size="13" text-anchor="middle">regression-suite</text>
+    </g>
+    <g class="mono" font-size="15">
+      <text class="fade t1" x="794" y="128" fill="#D8B4FE">$ npx playwright test</text>
+      <text class="fade t2" x="794" y="160"><tspan fill="#F472B6">✓</tspan><tspan fill="#CBD5E1" dx="10">auth / login.spec.ts</tspan></text>
+      <text class="fade t3" x="794" y="190"><tspan fill="#F472B6">✓</tspan><tspan fill="#CBD5E1" dx="10">cart / checkout.spec.ts</tspan></text>
+      <text class="fade t4" x="794" y="220"><tspan fill="#F472B6">✓</tspan><tspan fill="#CBD5E1" dx="10">api / orders.spec.ts</tspan></text>
+      <g class="fade t5">
+        <rect x="794" y="238" width="176" height="28" rx="6" fill="#DB2777" fill-opacity="0.16" stroke="#F472B6" stroke-opacity="0.55"/>
+        <text x="806" y="257" fill="#F9A8D4" font-weight="700">All checks passed</text>
+        <rect class="cursor" x="980" y="243" width="9" height="18" fill="#D8B4FE"/>
+      </g>
+    </g>
+  </g>
+</svg>
